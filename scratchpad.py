@@ -1,0 +1,3 @@
+# Zde piš kód pro Omegu...
+print("Omega System Ready.")
+Hi

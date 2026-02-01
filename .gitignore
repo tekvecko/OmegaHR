@@ -1,17 +1,7 @@
+# Ignoruj tajné klíče a konfigurace
+.env
 __pycache__/
-*.sqlite3
-nohup.out
-pids.txt
-test.txt
-SHADOW_REALM/
-pumpkin_universe/generated_sites/
-
-# Logs
-*.log
-nexus_logs/
-
-# Databaze
-*.db
-
-# Secrets
-api_key.txt
+*.pyc
+dist/
+venv/
+.DS_Store

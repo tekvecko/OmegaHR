@@ -1,55 +1,95 @@
-
 <!DOCTYPE html>
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rezervace Pneuservis</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>OMEGA PRIME // WEB NODE</title>
+    <style>
+        :root { --bg: #0d0d0d; --term: #0f111a; --acc: #00ff9d; --text: #e0e0e0; --err: #ff4545; }
+        body { background: var(--bg); color: var(--text); font-family: 'Courier New', monospace; margin: 0; padding: 20px; }
+        h1 { border-bottom: 2px solid var(--acc); padding-bottom: 10px; color: var(--acc); text-transform: uppercase; }
+        
+        .control-panel { background: var(--term); padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #333; }
+        select, input, button { background: #000; color: var(--acc); border: 1px solid var(--acc); padding: 10px; font-family: inherit; margin-right: 5px; }
+        button:hover { background: var(--acc); color: #000; cursor: pointer; }
+        input { width: 60%; }
+        
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .terminal-window { background: var(--term); border: 1px solid #444; border-radius: 5px; padding: 10px; height: 400px; overflow-y: auto; display: flex; flex-direction: column; }
+        .window-header { color: #888; font-size: 0.8em; border-bottom: 1px solid #333; margin-bottom: 10px; padding-bottom: 5px; }
+        .output-content { white-space: pre-wrap; flex-grow: 1; font-size: 0.9em; }
+        
+        .loader { color: var(--acc); display: none; }
+    </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Rezervační systém Pneuservis OMEGA</h1>
-        <p>Pro zobrazení volných termínů vyberte datum a klikněte na "Zobrazit".</p>
-        
-        <form method="get" action="{{ url_for('index') }}" class="date-selector">
-            <label for="date-picker">Vyberte datum:</label>
-            <input type="date" id="date-picker" name="date" value="{{ selected_date }}" min="{{ today }}">
-            <button type="submit">Zobrazit</button>
-        </form>
+    <h1>Omega Prime <span style="font-size:0.5em; color:#666">:: Web Neural Link</span></h1>
 
-        <hr>
+    <div class="control-panel">
+        <select id="targetModel">
+            <option value="all">⚡ TRI-CORE (Všechny modely)</option>
+            <option value="g">Google Gemini</option>
+            <option value="o">OpenAI GPT</option>
+            <option value="h">Hugging Face</option>
+        </select>
+        <input type="text" id="userPrompt" placeholder="Zadej příkaz pro systém..." onkeypress="if(event.key==='Enter') sendCommand()">
+        <button onclick="sendCommand()">ODESLAT [ENTER]</button>
+        <span id="status" class="loader">⏳ ZPRACOVÁVÁNÍ...</span>
+    </div>
 
-        <h2>Rezervace na den: {{ selected_date }}</h2>
-        {% if slots %}
-            <form method="post" action="{{ url_for('index') }}">
-                <input type="hidden" name="date" value="{{ selected_date }}">
-                
-                <label for="name">Jméno a příjmení:</label>
-                <input type="text" id="name" name="name" required>
-                
-                <label for="phone">Telefon:</label>
-                <input type="tel" id="phone" name="phone" required>
-                
-                <label for="license_plate">SPZ vozidla:</label>
-                <input type="text" id="license_plate" name="license_plate" required>
-                
-                <label for="time">Vyberte čas:</label>
-                <select id="time" name="time" required>
-                    {% for slot in slots %}
-                        <option value="{{ slot }}">{{ slot }}</option>
-                    {% endfor %}
-                </select>
-                
-                <button type="submit">Rezervovat termín</button>
-            </form>
-        {% else %}
-            <p class="no-slots">Pro vybraný den ({{ selected_date }}) nejsou k dispozici žádné volné termíny. Zkuste prosím jiné datum.</p>
-        {% endif %}
-        
-        <div class="admin-link">
-            <a href="{{ url_for('admin') }}">Zobrazit administraci</a>
+    <div class="grid-container">
+        <div class="terminal-window" style="border-top: 3px solid #4285F4;">
+            <div class="window-header">GOOGLE GEMINI NODE</div>
+            <div id="out-google" class="output-content">Waiting for input...</div>
+        </div>
+
+        <div class="terminal-window" style="border-top: 3px solid #10a37f;">
+            <div class="window-header">OPENAI GPT NODE</div>
+            <div id="out-openai" class="output-content">Waiting for input...</div>
+        </div>
+
+        <div class="terminal-window" style="border-top: 3px solid #FFD21E;">
+            <div class="window-header">HUGGING FACE NODE</div>
+            <div id="out-hf" class="output-content">Waiting for input...</div>
         </div>
     </div>
+
+    <script>
+        async function sendCommand() {
+            const prompt = document.getElementById('userPrompt').value;
+            const target = document.getElementById('targetModel').value;
+            const status = document.getElementById('status');
+            
+            if (!prompt) return;
+
+            status.style.display = 'inline';
+            document.getElementById('userPrompt').value = '';
+
+            try {
+                const response = await fetch('/generate', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ prompt: prompt, target: target })
+                });
+                
+                const data = await response.json();
+                
+                if (data.google) updateTerm('out-google', data.google);
+                if (data.openai) updateTerm('out-openai', data.openai);
+                if (data.hf) updateTerm('out-hf', data.hf);
+                
+            } catch (e) {
+                alert("Chyba spojení: " + e);
+            } finally {
+                status.style.display = 'none';
+            }
+        }
+
+        function updateTerm(id, text) {
+            const el = document.getElementById(id);
+            el.innerText = text; 
+            el.scrollTop = el.scrollHeight;
+        }
+    </script>
 </body>
 </html>

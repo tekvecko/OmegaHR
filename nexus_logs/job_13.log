@@ -1,0 +1,22 @@
+>>> OMEGA Trap Server running on http://0.0.0.0:8080
+>>> Waiting for connections...
+ * Serving Flask app 'trap_server'
+ * Debug mode: off
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/v1/submit?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '29'}
+[TRAP] Body:
+{"user": "test", "data": 123}
+----------------------------------------
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/v1/submit?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '45'}
+[TRAP] Body:
+{"user":"omega", "data_id":77, "status":"ok"}
+----------------------------------------
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (7) Failed to connect to localhost port 8080 after 5 ms: Could not connect to server

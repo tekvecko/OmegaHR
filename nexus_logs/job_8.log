@@ -1,0 +1,18 @@
+ANALÝZA: Chyba 'ERR 7' (Connection refused) znamená, že server neběžel, když se ho 'curl' pokusil kontaktovat. Server spuštěný na popředí blokoval terminál.
+>>> Náprava: Spouštím server na pozadí a provádím test znovu.
+>>> OMEGA Trap Server running on http://0.0.0.0:8080
+>>> Waiting for connections...
+ * Serving Flask app 'trap_server'
+ * Debug mode: off
+>>> Server běží na pozadí s PID: 6789
+>>> Testuji server pomocí POST požadavku s JSON daty...
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '33'}
+[TRAP] Body:
+{"user":"omega", "action":"test"}
+----------------------------------------
+OK
+>>> Test dokončen. Nyní ukončuji server.
+>>> Server (PID: 6789) byl zastaven.

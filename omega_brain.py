@@ -1,30 +1,57 @@
-import os
-import google.generativeai as genai
-import json
-import time
+import json, os, datetime
 
-# --- KONFIGURACE ---
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-# Zde opravujeme chybějící proměnnou
-SHADOW_DIR = os.path.join(BASE_DIR, "SHADOW_REALM")
-API_KEY_FILE = os.path.join(BASE_DIR, "api_key.txt")
+MEMORY_FILE = "omega_ltm.json"
 
-def analyze_situation():
-    # Načtení klíče
-    try:
-        with open(API_KEY_FILE, "r") as f:
-            genai.configure(api_key=f.read().strip())
-    except Exception as e:
-        print(f"Brain Error: {e}")
-        return
-
-    # Tady byla chyba - SHADOW_REALM neexistoval, použijeme SHADOW_DIR
-    db_path = os.environ.get("OMEGA_DB_PATH", "omega.db")
+class OmegaMemory:
+    def __init__(self):
+        if not os.path.exists(MEMORY_FILE):
+            with open(MEMORY_FILE, 'w') as f: json.dump([], f)
     
-    print(f"   [BRAIN] Analyzuji kontext: {db_path}...")
-    # Zde by následovala logika čtení DB a volání AI
-    # Prozatím jen placeholder, aby to nepadalo
-    time.sleep(1) 
+    def remember(self, text, tags=[]):
+        try:
+            with open(MEMORY_FILE, 'r+') as f:
+                try:
+                    mem = json.load(f)
+                except json.JSONDecodeError:
+                    mem = [] # Fallback if file is corrupted
+                
+                entry = {
+                    "timestamp": str(datetime.datetime.now()),
+                    "content": text,
+                    "tags": tags
+                }
+                mem.append(entry)
+                f.seek(0)
+                json.dump(mem, f, indent=4)
+                f.truncate()
+            return "ULOŽENO DO PAMĚTI."
+        except Exception as e:
+            return f"CHYBA PAMĚTI: {e}"
+
+    def recall(self, query):
+        # --- UPGRADE: KEYWORD SEARCH ---
+        # Rozdělíme dotaz na slova a zahodíme ta krátká (pod 3 znaky)
+        keywords = [w.lower() for w in query.split() if len(w) > 3]
+        
+        results = []
+        try:
+            with open(MEMORY_FILE, 'r') as f:
+                mem = json.load(f)
+            
+            for entry in mem:
+                content_lower = entry['content'].lower()
+                # Pokud záznam obsahuje JAKÉKOLIV klíčové slovo z dotazu
+                if any(k in content_lower for k in keywords):
+                    results.append(entry)
+                    
+            if not results:
+                return "V paměti nebyla nalezena žádná data odpovídající klíčovým slovům."
+            return json.dumps(results[-3:], indent=2) # Vrať 3 nejnovější nálezy
+        except Exception as e:
+            return f"CHYBA ČTENÍ PAMĚTI: {e}"
 
 if __name__ == "__main__":
-    analyze_situation()
+    # Rychlý test
+    brain = OmegaMemory()
+    print("TEST HLEDÁNÍ 'MOJEID':")
+    print(brain.recall("Co víš o MojeID?"))

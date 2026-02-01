@@ -1,0 +1,33 @@
+>>> OMEGA Trap Server running on http://0.0.0.0:8080
+>>> Waiting for connections...
+ * Serving Flask app 'trap_server'
+ * Debug mode: off
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '32'}
+[TRAP] Body:
+{"user":"omega","action":"test"}
+----------------------------------------
+>>> Testovací POST požadavek s JSON daty odeslán.
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '32'}
+[TRAP] Body:
+{"user":"omega","action":"test"}
+----------------------------------------
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '32'}
+[TRAP] Body:
+{"user":"omega","action":"test"}
+----------------------------------------
+[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '33'}
+[TRAP] Body:
+{"user":"omega", "action":"test"}
+----------------------------------------

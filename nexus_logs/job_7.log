@@ -1,0 +1,17 @@
+>>> OMEGA Trap Server running on http://0.0.0.0:8080
+>>> Waiting for connections...
+ * Serving Flask app 'trap_server'
+ * Debug mode: off
+>>> Server detekován (PID: 6618). Testuji POST požadavek...
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0[TRAP] Connection from: 127.0.0.1
+[TRAP] Method: POST
+[TRAP] Path: /api/data?
+[TRAP] Headers: {'Host': 'localhost:8080', 'User-Agent': 'curl/8.18.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'Content-Length': '32'}
+[TRAP] Body:
+{"user":"omega","action":"test"}
+----------------------------------------
+100     34 100      2 100     32    152   2443                              0100     34 100      2 100     32    150   2413                              0100     34 100      2 100     32    149   2395                              0
+OK
+>>> Test dokončen. Ukončuji server...

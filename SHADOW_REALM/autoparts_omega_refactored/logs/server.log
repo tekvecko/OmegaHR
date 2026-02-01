@@ -1,0 +1,422 @@
+ * Serving Flask app 'server'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.19:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [27/Jan/2026 13:38:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 13:38:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 13:38:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 13:39:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 13:39:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [27/Jan/2026 13:39:35] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:25] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:31] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:35] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:40] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:01:43] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:03:00] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:03:00,625] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:00] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:03:00,959] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:00] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:03:01] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:03:07] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:03:07,990] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:07] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:03:08,323] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:08] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:03:08] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:03:12] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:03:12,900] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:12] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:03:13,212] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:13] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:03:13] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:03:18] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:03:19,258] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:19] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:03:19,665] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:19] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:03:19] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:03:24] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:03:25,004] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:25] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:03:25,352] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:03:25] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:03:25] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:05:06] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:05:06,360] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:06] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:05:06,671] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:06] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:05:06] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:05:13] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:05:13,412] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:13] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:05:13,741] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:13] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:05:13] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:05:21] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:05:21,526] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:21] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:05:21,832] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:21] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:05:21] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:05:26] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:05:26,837] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:26] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:05:27,155] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:27] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:05:27] "GET /view HTTP/1.1" 200 -
+127.0.0.1 - - [27/Jan/2026 14:05:32] "GET / HTTP/1.1" 200 -
+[2026-01-27 14:05:32,477] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:32] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+[2026-01-27 14:05:32,789] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:05:32] "[35m[1mPOST /log HTTP/1.1[0m" 500 -
+127.0.0.1 - - [27/Jan/2026 14:05:32] "GET /view HTTP/1.1" 200 -
+[2026-01-27 14:12:21,768] ERROR in app: Exception on /log [POST]
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/home/SHADOW_REALM/server.py", line 24, in log_msg
+    return jsonify({"status": "ok"})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table logs has 3 columns but 2 values were supplied
+127.0.0.1 - - [27/Jan/2026 14:12:21] "[35m[1mPOST /log HTTP/1.1[0m" 500 -

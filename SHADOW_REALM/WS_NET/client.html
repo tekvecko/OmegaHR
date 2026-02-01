@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Omega Prime Link</title>
+    <style>body{background:#111;color:#0f0;font-family:monospace;padding:20px;}</style>
+</head>
+<body>
+    <h2>⚡ Omega Prime Uplink</h2>
+    <div id="status">Disconnected</div>
+    <br>
+    <input type="text" id="msg" placeholder="Enter command...">
+    <button onclick="send()">SEND</button>
+    <div id="log"></div>
+
+    <script>
+        let ws = new WebSocket("ws://" + location.hostname + ":8080");
+        
+        ws.onopen = function() {
+            document.getElementById("status").innerText = "✅ CONNECTED (WebSocket 101)";
+            log("System linked.");
+        };
+        
+        ws.onmessage = function(event) {
+            log("Server: " + event.data);
+        };
+
+        function send() {
+            let txt = document.getElementById("msg").value;
+            ws.send(txt);
+            log("You: " + txt);
+        }
+        
+        function log(text) {
+            let div = document.createElement("div");
+            div.innerText = text;
+            document.getElementById("log").appendChild(div);
+        }
+    </script>
+</body>
+</html>

@@ -1,36 +1,28 @@
-# OMEGA PRIME CONFIGURATION [v9.1 - Tri-Core]
+import os
+from dotenv import load_dotenv
+
+# Načtení proměnných z .env
+load_dotenv(os.path.expanduser("~/OmegaCore/.env"))
+
 config = {
     "ai": {
-        # PRIMÁRNÍ MOZEK (Legacy pointer pro starší skripty)
-        "model": "gemini-2.5-pro",
+        "google_key": os.getenv("GOOGLE_API_KEY"),
+        "openai_key": os.getenv("OPENAI_API_KEY"),
+        "hf_key": os.getenv("HUGGINGFACE_API_KEY"),  # Tento řádek ti chyběl
         
-        # HIERARCHIE ODOLNOSTI (Pro -> Flash -> Legacy)
-        "fallback_order": [
-            "gemini-2.5-pro",    # 1. Nejsilnější PRO
-            "gemini-2.5-flash",  # 2. Nejrychlejší ZÁLOHA
-            "gemini-2.0-flash"   # 3. Stabilní POSLEDNÍ ZÁCHRANA
-        ],
-        
-        "temperature": 0.7
+        # Modely
+        "google_model": "gemini-2.0-flash",
+        "openai_model": "gpt-4o-mini",
+        "hf_model": "mistralai/Mistral-7B-Instruct-v0.3"
+    },
+    "paths": {
+        "root": "OmegaCore",
+        "data_dir": "OmegaCore/BRIDGE_DATA",
+        "logs": "OmegaCore/logs",
+        "shadow_realm": "OmegaCore/SHADOW_REALM"
     },
     "system": {
-        "version": "v9.1",
-        "shadow_dir": "/data/data/com.termux/files/home/OmegaCore/SHADOW_REALM"
+        "version": "3.3.0 (Tri-Core Fixed)",
+        "language": "cz"
     }
 }
-
-# ==========================================
-# OMEGA PRIME: GENERATION 2 UPGRADE PACK
-# Authorized by: User & Core
-# ==========================================
-config.update({
-    'system_version': 2.0,
-    'codename': 'ASCENSION',
-    'status': 'ONLINE',
-    'security_level': 'HIGH',
-    'gen2_capabilities': [
-        'autonomous_file_management',
-        'dynamic_resilience',
-        'shadow_realm_native'
-    ]
-})

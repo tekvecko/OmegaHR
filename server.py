@@ -1,15 +1,9 @@
+[OMEGA ERROR REPORT]
+File: server.py
+Timestamp: 2026-01-30T15:51:57.082Z
 
-from flask import Flask
-
-# Vytvoření instance Flask aplikace
-app = Flask(__name__)
-
-# Definice hlavní (root) cesty '/'
-@app.route('/')
-def omega_home():
-    return "OMEGA SERVER IS RUNNING"
-
-# Spuštění serveru, pokud je skript spuštěn přímo
-if __name__ == '__main__':
-    # '0.0.0.0' zpřístupní server zvenčí kontejneru/stroje
-    app.run(host='0.0.0.0', port=5000)
+ERROR:
+ * Serving Flask app 'server'
+ * Debug mode: off
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.

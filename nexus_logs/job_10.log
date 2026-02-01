@@ -1,0 +1,8 @@
+>>> Server běží v popředí. Zastavuji (Ctrl+C)...
+>>> OMEGA Trap Server running on http://0.0.0.0:8080
+>>> Waiting for connections...
+ * Serving Flask app 'trap_server'
+ * Debug mode: off
+Address already in use
+Port 8080 is in use by another program. Either identify and stop that program, or start the server with a different port.
+>>> Testovací POST požadavek s JSON daty odeslán.

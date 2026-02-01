@@ -1,0 +1,13 @@
+2026-01-28 00:01:47,415 [INFO]: Skript startuje...
+2026-01-28 00:01:47,415 [INFO]: Dělím číslo 10 číslem 2.
+2026-01-28 00:01:47,415 [INFO]: Výsledek je 5.0.
+2026-01-28 00:01:47,415 [INFO]: Nyní se pokusím o neplatnou operaci (dělení nulou).
+2026-01-28 00:01:47,415 [ERROR]: Během provádění skriptu došlo k neočekávané chybě!
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/OmegaCore/ai_repair_patch.py", line 49, in <module>
+    hlavni_funkce_skriptu()
+  File "/data/data/com.termux/files/home/OmegaCore/ai_repair_patch.py", line 40, in hlavni_funkce_skriptu
+    nebezpecny_vysledek = a / 0
+                          ~~^~~
+ZeroDivisionError: division by zero
+2026-01-28 00:01:47,421 [INFO]: Běh skriptu byl ukončen.
